@@ -1,0 +1,19 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/beata-dan/fruit-salad-app#readme",
+  "bugs": {
+    "url": "https://github.com/beata-dan/fruit-salad-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beata-dan/fruit-salad-app.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+  }
+}
